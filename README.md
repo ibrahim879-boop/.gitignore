@@ -1,1 +1,9 @@
-# .gitignore
+__pycache__/
+
+venv/
+
+.env
+
+db.sqlite3
+
+*.pyc
